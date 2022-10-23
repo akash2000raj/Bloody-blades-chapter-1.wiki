@@ -9,4 +9,4 @@ You can play here 👇
 
 
 
-## All the source codes are publicly available on . You can make this game of your own way. 
+## All the source codes are publicly available on Github . You can make this game of your own way. 
